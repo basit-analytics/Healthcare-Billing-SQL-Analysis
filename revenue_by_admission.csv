@@ -1,0 +1,4 @@
+"Admission Type",total_patients,total_revenue,avg_billing
+Elective,18618,477631870.78,25654.31
+Urgent,18538,474030377,25570.74
+Emergency,18236,465823720.14,25544.18

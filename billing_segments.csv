@@ -1,0 +1,4 @@
+billing_segment,total_patients,avg_billing
+"High (Above 30K)",22670,40084.19
+"Medium (10K-30K)",22578,20052.74
+"Low (Under 10K)",10144,5523.13

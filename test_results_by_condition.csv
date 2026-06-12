@@ -1,0 +1,19 @@
+"Medical Condition","Test Results",total_patients,pct_within_condition
+Arthritis,Abnormal,3188,34.25
+Arthritis,Inconclusive,3088,33.18
+Arthritis,Normal,3032,32.57
+Asthma,Normal,3147,34.26
+Asthma,Inconclusive,3029,32.98
+Asthma,Abnormal,3009,32.76
+Cancer,Abnormal,3118,33.79
+Cancer,Inconclusive,3060,33.16
+Cancer,Normal,3049,33.04
+Diabetes,Abnormal,3168,34.05
+Diabetes,Normal,3090,33.21
+Diabetes,Inconclusive,3046,32.74
+Hypertension,Normal,3142,33.99
+Hypertension,Inconclusive,3091,33.43
+Hypertension,Abnormal,3012,32.58
+Obesity,Abnormal,3132,33.93
+Obesity,Normal,3057,33.12
+Obesity,Inconclusive,3042,32.95
